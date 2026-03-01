@@ -1,0 +1,1 @@
+from huggingface_hub import HfApi; api = HfApi(); models = api.list_models(filter='text-generation', sort='downloads', direction=-1, limit=3); print('--- DETECTED AI ENTITIES ---'); [print(f'Model: {m.id} | Downloads: {m.downloads}') for m in models]
